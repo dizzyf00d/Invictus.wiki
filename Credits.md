@@ -1,3 +1,4 @@
+* [ImperareTibi](https://github.com/ImperareTibi/)'s [Invictus](https://github.com/ImperareTibi/Invictus) which this config is forked from.
 * [mastercomfig](https://mastercomfig.com/).
 * [Team Fortress 2 Wiki](http://wiki.teamfortress.com) for their scripting tutorials.
 * [Lyrositor](https://github.com/Lyrositor)'s [TF2 Scripts](https://github.com/Lyrositor/TF2-Scripts).
