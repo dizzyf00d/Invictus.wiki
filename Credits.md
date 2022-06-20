@@ -1,4 +1,3 @@
-# Credits
 * [mastercomfig](https://mastercomfig.com/).
 * [Team Fortress 2 Wiki](http://wiki.teamfortress.com) for their scripting tutorials.
 * [Lyrositor](https://github.com/Lyrositor)'s [TF2 Scripts](https://github.com/Lyrositor/TF2-Scripts).
