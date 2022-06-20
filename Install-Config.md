@@ -1,3 +1,5 @@
+There are multiple ways to install Invictus. Here are two main methods to install and their instructions.
+
 ## Standard Install
 Install Invictus into the custom folder. This is the easiest and cleanest way.
 * Download the ZIP file [here]().
