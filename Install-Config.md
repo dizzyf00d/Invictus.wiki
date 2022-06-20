@@ -2,13 +2,18 @@ There are multiple ways to install Invictus. Here are two main methods to instal
 
 ## Standard Install
 Install Invictus into the custom folder. This is the easiest and cleanest way.
-* Download the ZIP file [here]().
-* Extract the folder into `tf\custom` in the `Team Fortress 2` folder.
+1. Download the ZIP file [here]().
+2. Extract the folder into `tf\custom` in the `Team Fortress 2` folder.
 
 ## cfg folder Install
 Install Invictus into the cfg folder. This can help with load times but can be harder to maintain.
-* Download the ZIP file [here]().
-* Extract the folder into `tf\cfg` in the `Team Fortress 2` folder.
+1. Download the ZIP file [here]().
+2. Extract the folder into `tf\cfg` in the `Team Fortress 2` folder.
+
+## Installing with Mastercomfig.
+Invictus supports integration with mastercomfig. You can find it [here](https://mastercomfig.com/app/).
+1. Install mastercomfig as its instructions say.
+2. Install Invictus using the [Standard Install](https://github.com/dizzyf00d/Invictus/wiki/Install-Config/#standard-install) method.
 
 ## Find Team Fortress 2 Folder
 For those that need help finding the Team Fortress 2 folder.
