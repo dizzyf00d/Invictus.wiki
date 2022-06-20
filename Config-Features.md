@@ -10,7 +10,7 @@
 * **Medic/Über Switcher:** Switches between calling for either a Medic or Übercharge when `modKey` has been pressed down or not (default key: `E` to call).
 * **Null Cancelling Movement:** Let's you immediately change direction.
 
-# Class Specific Features
+## Class-Specific Features
 * **Scout**:
   * **Secondary Weapon Toggle**: This allows the Scout to quickly throw the secondary weapon (e.g. mad milk), or switch to the winger for a greater jump height.
 * **Soldier**:
