@@ -1,4 +1,3 @@
-## Config Features
 * **Mod Key:** Used in conjunction with another key (default key: `CTRL`) for more keyboard functionality.
 * **Wait Tester:** Checks to see if the server has the wait command enabled.
 * **Interp:** Sets the interp for different classes based on if they use projectiles or not.
