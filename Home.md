@@ -1,4 +1,3 @@
-# Invictus Documentation
 Documentation to help you with downloading, running and understanding what this config does.
 
 ## Instructions
