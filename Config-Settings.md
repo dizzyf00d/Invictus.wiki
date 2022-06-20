@@ -21,6 +21,7 @@ For class-specific config settings you can find them in the folder `overrides` a
 * `no_auto_rezoom`
 * `rocket_jump`
 * `secondary_buff`
+* `demo_sticky_jump`
 * `keypad_disguise`
 * `spy_taunt`
 * `disguise_weapon`
