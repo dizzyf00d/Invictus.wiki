@@ -1,4 +1,3 @@
-## Installation
 Extract the ZIP file, copy and paste the folder into `tf\custom`, found in the `Team Fortress 2` folder.  
 Inside `tf\custom` should be the folder `Invictus`.
 
