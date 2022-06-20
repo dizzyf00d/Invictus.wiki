@@ -1,4 +1,3 @@
-## Settings
 The config comes with several user editable settings; edit them in `overrides\game_overrides.cfg`:
 * `modKey`
 * `wait_tester`
