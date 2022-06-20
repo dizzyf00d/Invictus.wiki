@@ -9,7 +9,7 @@
 * **Medic/Über Switcher:** Switches between calling for either a Medic or Übercharge when `modKey` has been pressed down or not (default key: `E` to call).
 * **Null Cancelling Movement:** Lets you immediately change direction.
 
-## Class Specific Features
+# Class Specific Features
 * **Scout: Secondary Weapon Toggle:** Allows the Scout to quickly throw the secondary weapon (e.g. mad milk), or switch to the winger for a greater jump height.
 * **Soldier: Rocket Jump:** A simple rocket jump script that doesn't use the wait command but still provides a decent jump. Jump script bound to `MOUSE2` when toggled on (use `R` to toggle).
 * **Engineer: Eureka Effect Teleport:** Press `Q` to go to spawn. Hold `CTRL` and Press `Q` to go to the teleporter exit.
