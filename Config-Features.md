@@ -1,4 +1,6 @@
+This documentation goes over what the config can do and how the user can edit it to their needs. Below is a list of both config features that all classes will use as well as individual class-specific features.
 
+## Features
 * **Mod Key:** Used in conjunction with another key (default key: `CTRL`) for more keyboard functionality.
 * **Wait Tester:** Checks to see if the server has the wait command enabled.
 * **Interp:** Sets the interp for different classes based on if they use projectiles or not.
