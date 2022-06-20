@@ -7,8 +7,8 @@ This documentation goes over what the config can do and how the user can edit it
 * **Auto Crouch-Jump:** Automatically crouch-jump when pressing the spacebar.
 * **Netgraph:** Provides you with info such as latency (ping in ms), server speeds, fps, interpolation and tickrate when you have pressed the `TAB` key.
 * **Viewmodel Toggler:** Toggles the display of the active weapons' viewmodel by pressing the `DELETE` key.
-* **Class Switcher:** Uses a Modkey and keys 1 through 9 to quickly switch class.
-* **Loutout Switcher:** Uses the Modkey and arrow keys to switch loadouts.
+* **Class Switcher:** Uses the `modKey and keys 1 through 9 to quickly switch classes.
+* **Loutout Switcher:** Uses the `modKey and arrow keys to switch loadouts.
 * **Medic/Über Switcher:** Switches between calling for either a Medic or Übercharge when `modKey` has been pressed down or not (default key: `E` to call).
 * **Null Cancelling Movement:** Prevents you from pressing two opposing directions, which causes you to stop moving.
 
@@ -20,7 +20,7 @@ This documentation goes over what the config can do and how the user can edit it
 * **Demoman**:
   * **Sticky Jump:** A simple sticky jump script based on the Soldier's Rocket Jump script. Jump script bound to `MOUSE2` when toggled on (use `R` to toggle).
 * **Engineer**:
-  * **Eureka Effect Teleport:** Press `Q` to go to spawn. Hold `CTRL` and Press `Q` to go to the teleporter exit.
+  * **Eureka Effect Teleport:** Press `Q` to go to spawn. Hold the `modKey and Press `Q` to go to the teleporter exit.
 * **Spy:**
   * **Taunt:** Automatically decloaks the spy before performing a taunt. Bound to `G`.
   * **Keypad Disguise:** Quickly disguise as a class by pressing `1-9` on the keypad. Pressing the `DELETE` keypad key will switch teams.
