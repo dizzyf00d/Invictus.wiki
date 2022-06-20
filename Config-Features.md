@@ -17,6 +17,8 @@ This documentation goes over what the config can do and how the user can edit it
   * **Secondary Weapon Toggle**: This allows the Scout to quickly throw the secondary weapon (e.g. mad milk), or switch to the winger for a greater jump height.
 * **Soldier**:
   * **Rocket Jump:** A simple rocket jump script that doesn't use the wait command but still provides a decent jump. Jump script bound to `MOUSE2` when toggled on (use `R` to toggle).
+* **Demoman**:
+  * **Sticky Jump:** A simple sticky jump script based on the Soldier's Rocket Jump script. Jump script bound to `MOUSE2` when toggled on (use `R` to toggle).
 * **Engineer**:
   * **Eureka Effect Teleport:** Press `Q` to go to spawn. Hold `CTRL` and Press `Q` to go to the teleporter exit.
 * **Spy:**
