@@ -5,6 +5,8 @@ Install Invictus into the custom folder. This is the easiest and cleanest way.
 1. Download the ZIP file (`Invictus_{date}.zip`) [here](https://github.com/dizzyf00d/Invictus/releases).
 2. Extract the folder into `tf\custom` in the `Team Fortress 2` folder.
 
+_Make sure to check that the file structure is `tf\custom\Invictus` and **not** `tf\custom\Invictus\Invictus` otherwise the config will not work._
+
 ## cfg folder Install
 Install Invictus into the cfg folder. This can help with load times but can be harder to maintain.
 1. Download the ZIP file [here]().
