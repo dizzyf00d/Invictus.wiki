@@ -3,7 +3,7 @@
 * [Install Config](https://github.com/dizzyf00d/Invictus/wiki/Install-Config)
 * [Config Features](https://github.com/dizzyf00d/Invictus/wiki/Config-Features)
 * [Config Settings](https://github.com/dizzyf00d/Invictus/wiki/Config-Settings)
-* [Keyboard Binds](https://github.com/dizzyf00d/Invictus/wiki/Keyboard-Binds)
+* [Config Binds](https://github.com/dizzyf00d/Invictus/wiki/Binds)
 * [Uninstall Config](https://github.com/dizzyf00d/Invictus/wiki/Uninstall-Config)
 * [Things To-Do](https://github.com/dizzyf00d/Invictus/wiki/Things-To-Do)
 * [Credits](https://github.com/dizzyf00d/Invictus/wiki/Credits)
