@@ -1,1 +1,0 @@
-<<<< [Home](https://github.com/dizzyf00d/Invictus/wiki) ---- [Install Config](https://github.com/dizzyf00d/Invictus/wiki/Install-Config) >>>>
