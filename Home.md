@@ -1,4 +1,4 @@
-Documentation to help you with downloading, running and understanding what Invictus does and how to edit the config to suite your needs.
+Documentation to help you download, run, and understand what Invictus does and how to edit the config to suit your needs.
 
 ### Step-by-Step Guide:
 1. [Launch Options](https://github.com/dizzyf00d/Invictus/wiki/Launch-Options)
