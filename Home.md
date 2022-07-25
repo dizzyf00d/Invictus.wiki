@@ -8,5 +8,4 @@ Documentation to help you download, run, and understand what Invictus does and h
 5. [Config Binds](https://github.com/dizzyf00d/Invictus/wiki/Binds)
 6. [Uninstall Config](https://github.com/dizzyf00d/Invictus/wiki/Uninstall-Config)
 
-* [Things To-Do](https://github.com/dizzyf00d/Invictus/wiki/Things-To-Do)
 * [Credits](https://github.com/dizzyf00d/Invictus/wiki/Credits)
